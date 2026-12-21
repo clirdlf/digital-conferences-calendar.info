@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@fullcalendar/google-calendar": "^7.1.1",
-    "fullcalendar": "^7.1.1",
+    "fullcalendar": "^7.2.0",
     "temporal-polyfill": "^1.0.8"
   },
   "type": "module"
