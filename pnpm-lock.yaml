@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       '@fullcalendar/google-calendar':
-        specifier: ^7.1.1
-        version: 7.1.1(temporal-polyfill@1.0.8)
+        specifier: ^7.2.0
+        version: 7.2.0(temporal-polyfill@1.0.8)
       fullcalendar:
         specifier: ^7.1.1
         version: 7.1.1(temporal-polyfill@1.0.8)
@@ -193,16 +193,27 @@ packages:
     peerDependencies:
       temporal-polyfill: ^1.0.1
 
+  '@full-ui/headless-calendar@7.2.0':
+    resolution: {integrity: sha512-BL74QrAYpxuTceH2/EilmpPcLbdjsyQuDqE8ZgiZw3y8xd/odAfp6ElJn5PrRPX8/GjuekKyl1B62J5vDN9kEg==}
+    peerDependencies:
+      temporal-polyfill: ^1.0.7
+
   '@fullcalendar/core@7.1.1':
     resolution: {integrity: sha512-QYTmaq52uxvGLk9EX60p+4zYIE+baGDdbYEITW4iovevohlpl1Jg7u3X2hfW1//yk0cs7d1Kd3yOBcaMnObITg==}
     peerDependencies:
       '@full-ui/headless-calendar': 7.1.1
       temporal-polyfill: ^1.0.1
 
-  '@fullcalendar/google-calendar@7.1.1':
-    resolution: {integrity: sha512-bU3L9AbE/sOnqOoZvAeybX7aqT0mlmyiNMh5fJSk/MlVXlOFi0LCloHwlIVhbeOuulcxGip+pRENKi4F+4qVew==}
+  '@fullcalendar/core@7.2.0':
+    resolution: {integrity: sha512-vJthiKOACvFEPNCGXt67wcsbp6IhXXJf6D2GshBLX5kkWN+fwrh+x6bbt6dvv8mlqE+fh7TfiGXZB2b7KTtFVw==}
     peerDependencies:
-      temporal-polyfill: ^1.0.1
+      '@full-ui/headless-calendar': 7.2.0
+      temporal-polyfill: ^1.0.7
+
+  '@fullcalendar/google-calendar@7.2.0':
+    resolution: {integrity: sha512-uuaVVYfgSbpVzMqXTnnjwmw21aaNWm1OY7nEVgoZBHrTe+yUjZhDagLnZ6lieyF4yoHXhY1tU873ubLrIcQwnA==}
+    peerDependencies:
+      temporal-polyfill: ^1.0.7
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -703,15 +714,24 @@ snapshots:
     dependencies:
       temporal-polyfill: 1.0.8
 
+  '@full-ui/headless-calendar@7.2.0(temporal-polyfill@1.0.8)':
+    dependencies:
+      temporal-polyfill: 1.0.8
+
   '@fullcalendar/core@7.1.1(@full-ui/headless-calendar@7.1.1(temporal-polyfill@1.0.8))(temporal-polyfill@1.0.8)':
     dependencies:
       '@full-ui/headless-calendar': 7.1.1(temporal-polyfill@1.0.8)
       temporal-polyfill: 1.0.8
 
-  '@fullcalendar/google-calendar@7.1.1(temporal-polyfill@1.0.8)':
+  '@fullcalendar/core@7.2.0(@full-ui/headless-calendar@7.2.0(temporal-polyfill@1.0.8))(temporal-polyfill@1.0.8)':
     dependencies:
-      '@full-ui/headless-calendar': 7.1.1(temporal-polyfill@1.0.8)
-      '@fullcalendar/core': 7.1.1(@full-ui/headless-calendar@7.1.1(temporal-polyfill@1.0.8))(temporal-polyfill@1.0.8)
+      '@full-ui/headless-calendar': 7.2.0(temporal-polyfill@1.0.8)
+      temporal-polyfill: 1.0.8
+
+  '@fullcalendar/google-calendar@7.2.0(temporal-polyfill@1.0.8)':
+    dependencies:
+      '@full-ui/headless-calendar': 7.2.0(temporal-polyfill@1.0.8)
+      '@fullcalendar/core': 7.2.0(@full-ui/headless-calendar@7.2.0(temporal-polyfill@1.0.8))(temporal-polyfill@1.0.8)
       temporal-polyfill: 1.0.8
 
   '@jridgewell/gen-mapping@0.3.13':
