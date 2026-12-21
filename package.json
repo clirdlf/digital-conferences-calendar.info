@@ -18,7 +18,7 @@
   "license": "ISC",
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.3",
-    "tailwindcss": "^4.3.3",
+    "tailwindcss": "^4.3.5",
     "vite": "^8.3.6"
   },
   "dependencies": {
